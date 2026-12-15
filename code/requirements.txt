@@ -1,0 +1,13 @@
+# Runtime dependencies for the campaign agent and evaluator (Python 3.11).
+# Versions are the ones the submitted run used.
+# Both providers (NVIDIA API Catalog and Google Gemini) are reached through their OpenAI-compatible
+# endpoints, so the openai SDK is the only client.
+openai==3.68.0
+pydantic==2.14.4
+python-dotenv==1.2.4
+
+# Tests
+pytest==9.2.0
+
+# System tool (not pip): ffmpeg / ffprobe on PATH, used only when rebuilding creative cards
+# (python -m media.cards); the submitted cards are included in creative_cards/.
